@@ -1,0 +1,180 @@
+.crypto-table-container {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.crypto-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.crypto-table thead {
+  background-color: var(--bg-table-header);
+  transition: background-color 0.3s ease;
+}
+
+.crypto-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border-color);
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.crypto-table tbody tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.2s, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.crypto-table tbody tr:hover {
+  background-color: var(--bg-hover);
+}
+
+.crypto-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.crypto-row {
+  cursor: pointer;
+}
+
+.rank-cell {
+  padding: 1rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.name-cell {
+  padding: 1rem;
+}
+
+.crypto-name-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.crypto-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.crypto-name-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.crypto-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.crypto-symbol {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.price-cell {
+  padding: 1rem;
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.change-cell {
+  padding: 1rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.change-cell.positive {
+  color: var(--success);
+}
+
+.change-cell.negative {
+  color: var(--error);
+}
+
+.market-cap-cell {
+  padding: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.action-cell {
+  padding: 1rem;
+}
+
+.action-cell button {
+  margin-right: 0.5rem;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  transition: color 0.2s;
+}
+
+.action-btn:hover {
+  color: #fbbf24;
+}
+
+.add-btn {
+  background-color: var(--accent-primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+@media (max-width: 768px) {
+  .crypto-table {
+    font-size: 0.85rem;
+  }
+
+  .crypto-table th,
+  .crypto-table td {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .crypto-image {
+    width: 32px;
+    height: 32px;
+  }
+
+  .action-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
